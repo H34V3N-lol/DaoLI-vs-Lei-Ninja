@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\zhuomian\\\u5317\\\u8BFE\u8BBE\\easy\\1\\renshu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D338963-9192-4951-9077-56607159540D}|renshu.vcxproj|D:\\zhuomian\\\u5317\\\u8BFE\u8BBE\\easy\\1\\renshu\\renshu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9D338963-9192-4951-9077-56607159540D}|renshu.vcxproj|solutionrelative:renshu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "renshu.cpp",
+              "DocumentMoniker": "D:\\zhuomian\\\u5317\\\u8BFE\u8BBE\\easy\\1\\renshu\\renshu.cpp",
+              "RelativeDocumentMoniker": "renshu.cpp",
+              "ToolTip": "D:\\zhuomian\\\u5317\\\u8BFE\u8BBE\\easy\\1\\renshu\\renshu.cpp",
+              "RelativeToolTip": "renshu.cpp",
+              "ViewState": "AgIAAP8BAAAAAAAAAAAcwP8CAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-04T11:33:28.62Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

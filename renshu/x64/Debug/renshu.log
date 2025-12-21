@@ -1,0 +1,4 @@
+﻿  renshu.cpp
+D:\zhuomian\北\课设\easy\1\renshu\renshu.cpp(154,1): warning C4715: “ifinarea”: 不是所有的控件路径都返回值
+D:\zhuomian\北\课设\easy\1\renshu\renshu.cpp(161,1): warning C4715: “button”: 不是所有的控件路径都返回值
+  renshu.vcxproj -> D:\zhuomian\北\课设\easy\1\renshu\x64\Debug\renshu.exe
